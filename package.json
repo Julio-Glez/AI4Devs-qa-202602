@@ -6,5 +6,10 @@
     "schema": "backend/prisma/schema.prisma"
   },
   "devDependencies": {
+    "cypress": "^13.17.0"
+  },
+  "scripts": {
+    "cy:open": "cypress open",
+    "cy:run": "cypress run --spec \"cypress/integration/position.spec.js\""
   }
 }

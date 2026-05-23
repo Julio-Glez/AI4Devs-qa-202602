@@ -7,9 +7,19 @@ const StageColumn = ({ stage, index, onCardClick }) => (
     <Col md={3}>
         <Droppable droppableId={`${index}`}>
             {(provided) => (
-                <Card className="mb-4" ref={provided.innerRef} {...provided.droppableProps}>
-                    <Card.Header className="text-center">{stage.title}</Card.Header>
-                    <Card.Body>
+                <Card
+                    className="mb-4"
+                    ref={provided.innerRef}
+                    {...provided.droppableProps}
+                    data-testid={`kanban-column-${stage.id}`}
+                >
+                    <Card.Header
+                        className="text-center"
+                        data-testid={`kanban-column-title-${stage.id}`}
+                    >
+                        {stage.title}
+                    </Card.Header>
+                    <Card.Body data-testid={`kanban-column-body-${stage.id}`}>
                         {stage.candidates.map((candidate, idx) => (
                             <CandidateCard key={candidate.id} candidate={candidate} index={idx} onClick={onCardClick} />
                         ))}

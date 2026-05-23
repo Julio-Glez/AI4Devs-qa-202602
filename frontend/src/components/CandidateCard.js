@@ -11,11 +11,17 @@ const CandidateCard = ({ candidate, index, onClick }) => (
                 {...provided.draggableProps}
                 {...provided.dragHandleProps}
                 onClick={() => onClick(candidate)}
+                data-testid={`candidate-card-${candidate.id}`}
             >
                 <Card.Body>
-                    <Card.Title>{candidate.name}</Card.Title>
-                    <div>
-                        {Array.from({ length: candidate.rating }).map((_, i) => (
+                    <Card.Title data-testid={`candidate-name-${candidate.id}`}>
+                        {candidate.name}
+                    </Card.Title>
+                    <div
+                        data-testid={`candidate-score-${candidate.id}`}
+                        data-score={candidate.rating}
+                    >
+                        {Array.from({ length: Math.floor(candidate.rating) }).map((_, i) => (
                             <span key={i} role="img" aria-label="rating">🟢</span>
                         ))}
                     </div>

@@ -1,0 +1,14 @@
+- generic [ref=e3]:
+  - img "LTI Logo" [ref=e5]
+  - heading "Dashboard del Reclutador" [level=1] [ref=e6]
+  - generic [ref=e7]:
+    - generic [ref=e9]:
+      - heading "Añadir Candidato" [level=5] [ref=e10]
+      - link "Añadir Nuevo Candidato" [ref=e11] [cursor=pointer]:
+        - /url: /add-candidate
+        - button "Añadir Nuevo Candidato" [ref=e12]
+    - generic [ref=e14]:
+      - heading "Ver Posiciones" [level=5] [ref=e15]
+      - link "Ir a Posiciones" [ref=e16] [cursor=pointer]:
+        - /url: /positions
+        - button "Ir a Posiciones" [ref=e17]

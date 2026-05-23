@@ -1,0 +1,18 @@
+[     878ms] [INFO] %cDownload the React DevTools for a better development experience: https://reactjs.org/link/react-devtools font-weight:bold @ http://localhost:3000/static/js/bundle.js:81621
+[ 2249156ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:3010/positions:0
+[ 2249157ms] [ERROR] Failed to fetch positions Error: Network response was not ok
+    at fetchPositions (http://localhost:3000/static/js/bundle.js:1720:17) @ http://localhost:3000/static/js/bundle.js:1728
+[ 5241855ms] [INFO] %cDownload the React DevTools for a better development experience: https://reactjs.org/link/react-devtools font-weight:bold @ http://localhost:3000/static/js/bundle.js:81629
+[ 5243338ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:3010/positions:0
+[ 5243338ms] [ERROR] Failed to fetch positions Error: Network response was not ok
+    at fetchPositions (http://localhost:3000/static/js/bundle.js:1725:17) @ http://localhost:3000/static/js/bundle.js:1733
+[ 5353710ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:3010/positions:0
+[ 5353710ms] [ERROR] Failed to fetch positions Error: Network response was not ok
+    at fetchPositions (http://localhost:3000/static/js/bundle.js:1725:17) @ http://localhost:3000/static/js/bundle.js:1733
+[ 5399641ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:3010/positions:0
+[ 5399642ms] [ERROR] Failed to fetch positions Error: Network response was not ok
+    at fetchPositions (http://localhost:3000/static/js/bundle.js:1725:17) @ http://localhost:3000/static/js/bundle.js:1733
+[ 5574586ms] [INFO] %cDownload the React DevTools for a better development experience: https://reactjs.org/link/react-devtools font-weight:bold @ http://localhost:3000/static/js/bundle.js:81629
+[ 5574732ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:3010/positions:0
+[ 5574732ms] [ERROR] Failed to fetch positions Error: Network response was not ok
+    at fetchPositions (http://localhost:3000/static/js/bundle.js:1725:17) @ http://localhost:3000/static/js/bundle.js:1733
